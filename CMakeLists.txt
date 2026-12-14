@@ -2,11 +2,11 @@ cmake_minimum_required (VERSION 3.10)
 
 project ("Demo")
 
-set(APP_NAME "ABookPlayer")
+set(APP_NAME "GradTest")
 set(DEVELOPER_NAME "STACORP")
 set(RAM "1000") #Ram requirement (in kb)
 set(IMSI "1234567890" CACHE STRING "Imsi of first SIM-card")
-set(API "File SIM_card ProMng Audio") #Api for app, 
+set(API "File SIM_card ProMng") #Api for app, 
 set(APPID "0") #App id, special values: -1 is personal (imsi), 0 is in developing
 set(CERTID "1" CACHE STRING "") #Cert id use from you cert, 1 is personal (imsi)
 set(CERT "none" CACHE STRING "Path to cert, used when APPID!=-1 and CERTID!=1")
