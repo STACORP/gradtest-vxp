@@ -1,6 +1,6 @@
 set(TARGET_NAME "main")
 
-set(SOURCES abook.cpp)
+set(SOURCES gradtest.cpp)
 
 add_exec_vxp(${TARGET_NAME} 
     SRCS ${SOURCES}
